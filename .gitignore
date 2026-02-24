@@ -1,0 +1,98 @@
+# -----------------------------
+# OS / Editor
+# -----------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# -----------------------------
+# Python cache / build
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# -----------------------------
+# Secrets / local config
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# Logs / runtime
+# -----------------------------
+*.log
+logs/
+*.pid
+*.tmp
+
+# -----------------------------
+# Large model artifacts
+# -----------------------------
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# -----------------------------
+# Project generated data (root)
+# -----------------------------
+# Keep only light test assets and static config files under data/
+data/Tesla.pdf
+data/processed_docs/
+data/saved_images/
+data/saved_index/
+data/mongo_dump/
+data/qa_pairs/
+data/rerank_data/
+data/rerank_eval/
+data/summary_data/
+data/filtered_data/
+
+# -----------------------------
+# LlamaFactory generated artifacts
+# -----------------------------
+LlamaFactory/output/
+LlamaFactory/saves/
+LlamaFactory/__pycache__/
+LlamaFactory/data/summary_train.json
+LlamaFactory/data/summary_test.json
+LlamaFactory/data/summary_test_pred.json
+LlamaFactory/data/test_pred_before.json
+LlamaFactory/data/test_pred_after.json
+LlamaFactory/data/ragas_scores/
+
+# -----------------------------
+# RAG-Retrieval generated artifacts
+# -----------------------------
+RAG-Retrieval/**/output/
+RAG-Retrieval/**/logs/
+RAG-Retrieval/**/runs/
+RAG-Retrieval/**/checkpoints/
+RAG-Retrieval/**/wandb/
+RAG-Retrieval/**/tensorboard/
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.sqlite
+*.db
+*.bson
+
+
+test/

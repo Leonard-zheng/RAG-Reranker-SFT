@@ -1,0 +1,54 @@
+[project]
+name = "project1-rag"
+version = "0.1.0"
+description = "RAG pipeline with BM25 + Milvus + reranker + Ragas evaluation"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "fastapi==0.128.0",
+  "jieba==0.42.1",
+  "langchain-community==0.4.1",
+  "langchain-core==1.2.13",
+  "langchain-openai==1.1.10",
+  "langchain-text-splitters==1.1.0",
+  "more-itertools==10.8.0",
+  "openai==2.21.0",
+  "pydantic==2.12.5",
+  "pydantic-settings==2.12.0",
+  "PyMuPDF==1.26.7",
+  "pymilvus[milvus-lite,model]==2.6.9",
+  "pymongo==4.16.0",
+  "ragas==0.4.3",
+  "requests==2.32.5",
+  "scikit-learn==1.7.2",
+  "sentence-transformers==5.2.2",
+  "text2vec==1.3.8",
+  "tiktoken==0.12.0",
+  "torch==2.8.0",
+  "tqdm==4.67.1",
+  "transformers==4.57.3",
+  "uvicorn==0.40.0",
+  "rank-bm25>=0.2.2",
+  "modelscope>=1.34.0",
+  "peft>=0.18.1",
+  "flagembedding>=1.3.3",
+  "tensorboard>=2.20.0",
+  "datasets>=2.16.0,<=4.0.0",
+  "accelerate>=1.3.0,<=1.11.0",
+  "trl>=0.8.6,<=0.9.6",
+  "gradio>=4.38.0,<=5.31.0",
+  "sse-starlette>=3.2.0",
+  "matplotlib>=3.7.0",
+  "fire>=0.7.1",
+  "omegaconf>=2.3.0",
+  "av>=16.1.0",
+  "librosa>=0.11.0",
+  "tyro<0.9.0",
+]
+
+[project.optional-dependencies]
+vllm = [
+  "vllm==0.11.0; platform_system == 'Linux'",
+]
+
+[tool.uv]
+package = false
